@@ -1,1 +1,2 @@
-Welcome to the EarlyBird-BE wiki!
+EarlyBird-BE Wiki 페이지입니다! 😊
+
